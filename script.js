@@ -245,13 +245,6 @@ if (emailTextEl) {
       if (e.target.closest('#copy-email-btn')) return;
       handleCopy(e);
     });
-
-    emailDisplayBox.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter' || e.key === ' ') {
-        e.preventDefault();
-        handleCopy(e);
-      }
-    });
   }
 
   // When clicking quick topic templates: copy email and announce template opening
